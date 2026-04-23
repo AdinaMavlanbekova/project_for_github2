@@ -1,0 +1,179 @@
+:root {
+  --col-1: 25.24%;
+  --col-2: 41.42%;
+  --col-3: 33.34%;
+}
+
+.rates {
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  margin-bottom: 32px;
+}
+.topBgc {
+  background-color: var(--main-blue);
+  padding: 30px 15px 30px 32px;
+  display: grid;
+  grid-template-columns: var(--col-1) var(--col-2) var(--col-3);
+  align-items: center;
+
+  :nth-child(1) {
+    grid-column: 1;
+    display: flex;
+    justify-content: flex-start;
+  }
+  :nth-child(2) {
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+  }
+  :nth-child(3) {
+    grid-column: 3;
+    display: flex;
+    justify-content: center;
+  }
+}
+.bottomBgc {
+  background-color: #1A4BC3;
+;
+  padding: 9px 0;
+
+  display: grid;
+  grid-template-columns: var(--col-1) var(--col-2) var(--col-3);
+  align-items: center;
+}
+.kurs {
+  grid-column: 3;
+  display: flex;
+  justify-content: center;
+}
+
+.cardScroll {
+  width: 100%;
+  overflow-x: auto;              
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+
+  @media (min-width: 768px) {
+    overflow: visible;
+  }
+}
+.card {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px 0px #00000040;
+
+  @media (max-width: 767px) {
+    min-width: 708px;              
+  }
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.tableBgc {
+  display: flex;
+  flex-direction: column;
+}
+
+.bottomBgc {
+  background-color: #1642C8;
+  display: grid;
+  grid-template-columns: var(--col-1) var(--col-2) var(--col-3);
+  align-items: center;
+
+  p {
+    margin: 0;
+  }
+}
+.bgcBlock {
+  width: 33.3%;
+  text-align: center;
+}
+.catalog:nth-child(odd) {
+  background-color: var(--light-blue1);
+}
+.catalog:last-child {
+  border-bottom: 1px solid #5295DFCC;
+}
+.buySale {
+  grid-column: 2;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.codeName {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  width: 25.24%;
+}
+.valuteBlock {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px 32px;
+
+}
+
+.buySell {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 41.42%;
+
+  div {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.official {
+  display: flex;
+  justify-content: center;
+  width: 33.34%;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.note{
+  width: 100%;
+  padding: 18px 32px;
+  background: var(--white);
+  display: inline-flex;
+  gap: 8px;
+
+  :first-child {
+    white-space: nowrap;
+  }
+}
+
+.table::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 25.24%;
+  width: 1px;
+  background-color: #5295DFCC;
+}
+
+.table::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(25.24% + 41.42%); 
+  width: 1px;
+  background-color: #5295DFCC;
+}

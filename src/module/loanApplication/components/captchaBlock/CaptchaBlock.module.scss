@@ -1,0 +1,9 @@
+.captchaWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkboxError {
+  border-radius: 12px;
+}

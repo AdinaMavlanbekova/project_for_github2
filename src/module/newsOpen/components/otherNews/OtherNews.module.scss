@@ -1,0 +1,47 @@
+.otherNews {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cards {
+   width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+
+   @media (max-width: 768px) {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: 100%;
+    padding: 0 16px 8px;
+    margin: 0 -16px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+}
+.cardLink {
+  display: block;
+
+  @media (max-width: 768px) {
+    flex: 0 0 auto;
+    min-width: 223px;
+    width: min(400px, 85vw);
+    max-width: 400px;
+    scroll-snap-align: start;
+  }
+}
+
+.btn {
+  width: auto;
+  margin: 38px auto;
+}
+.title {
+  margin-bottom: 38px;
+}

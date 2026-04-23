@@ -1,0 +1,48 @@
+.cards {
+  max-width: 400px;
+  width: 100%;
+  height: 208px;
+  background-color: var(--light-blue1);
+  border-radius: 16px;
+  padding: 38px 48px;
+
+  @media (max-width: 1024px) {
+    width: 245px;
+    height: 154px;
+    border-radius: 10px;
+    padding: 15px;
+  }
+  
+  .main {
+    height: 72px;
+    overflow-y: auto;
+
+    width: 100%;
+    font-style: italic;
+    scrollbar-width: none;        
+    -ms-overflow-style: none; 
+
+    &:-webkit-scrollbar {
+      display: none;             
+    }
+
+    @media (max-width: 1024px) {
+      height: 82px;
+      p {
+        font-size: 14px;
+      }
+    }
+  }
+  .line {
+    height: 1px;
+    margin: 18px 0 18px;
+    background-color: var(--line-grey);
+
+    @media (max-width: 1024px) {
+      margin: 10px 0 10px;
+    }
+  }
+}
+html[data-accessible='true'] .cards {
+  height: auto;
+}

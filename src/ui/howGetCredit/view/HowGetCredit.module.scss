@@ -1,0 +1,82 @@
+.bgc {
+  height: 477px;
+  padding: 48px 0;
+  background: linear-gradient(131.41deg, #49CA49 17.79%, #0B550C 104.5%);
+
+  @media (max-width: 1024px) {
+    height: 357px;
+    padding: 38px 38px;
+  }
+  @media (max-width: 767px) {
+    height: auto;
+    padding: 38px 16px;
+  }
+}
+
+.title {
+  margin-bottom: 38px;
+  text-align: center;
+
+  @media (max-width: 1024px) {
+    margin-bottom: 28px;
+  }
+  @media (max-width: 767px) {
+    margin-bottom: 18px;
+  }
+}
+
+.cardWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+  }
+
+  .card {
+    padding: 0 7px;
+    width: 295px;
+    height: 238px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (max-width: 1024px) {
+      width: 222px;
+      height: 189px;
+    }
+
+    .number {
+      width: 90px;
+      height: 90px;
+      border-radius: 180px;
+      background-color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @media (max-width: 1024px) {
+        width: 60px;
+        height: 60px;
+      }
+    }
+
+    .subtitle {
+      margin: 18px 0 10px 0;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+    }
+    .text {
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+    }
+  }
+}

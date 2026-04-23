@@ -1,0 +1,36 @@
+.contactWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+
+  @media (max-width: 1024px) {
+    gap: 28px;
+    align-items: normal;
+  }
+  @media (max-width: 767px) {
+    gap: 18px;
+  }
+
+  .title {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+
+    @media (max-width: 1024px) {
+      gap: 20px;
+    }
+    @media (max-width: 767px) {
+      gap: 18px;
+      flex-direction: column;
+    }    
+  }
+}

@@ -1,0 +1,121 @@
+.wrap {
+  margin-left: 28px;
+
+  @media (max-width: 1024px) {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+  }
+  @media (max-width: 767px) {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    margin-left: 10px;
+  }
+}
+.table {
+  width: 1124px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  @media (max-width: 1024px) {
+    width: 1044px;
+  }
+}
+.th {
+  font-size: 17px;
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 2px solid #ababab;
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+.td {
+  padding: 9px;
+  border-bottom: 1px solid #d5d5d5;
+  @media (max-width: 1024px) {
+    padding: 8px;
+  }
+  @media (max-width: 767px) {
+    padding: 7px;
+  }
+}
+
+.td:first-child,
+.th:first-child {
+  width: 70px;
+  font-weight: 600;
+  text-align: start;
+}
+.td:nth-child(2),
+.th:nth-child(2) {
+  font-weight: 500;
+  text-align: start;
+  padding-left: 68px;
+  @media (max-width: 1024px) {
+    padding-left: 66px;
+  }
+}
+
+.th:nth-child(3),
+.th:nth-child(4),
+.th:nth-child(5),
+.th:nth-child(6) {
+  font-size: 17px;
+  text-align: end;
+  font-weight: 600;
+  padding-left: 18px;
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+.td:nth-child(3),
+.td:nth-child(4),
+.td:nth-child(5),
+.td:nth-child(6) {
+  font-size: 17px;
+  text-align: end;
+  font-weight: 500;
+  padding-left: 18px;
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+  @media (max-width: 767px) {
+    font-size: 15px;
+  }
+}
+.th:nth-child(6) {
+  width: 180px;
+}
+.rowTotal {
+  font-weight: 600;
+  background: #b6fcd8;
+  .td:nth-child(2),
+  .td:nth-child(3),
+  .td:nth-child(4),
+  .td:nth-child(5) {
+    font-weight: 600;
+  }
+}
+.rowTotal .td:nth-child(2) {
+  font-size: 17px;
+  text-align: end;
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+  @media (max-width: 767px) {
+    font-size: 15px;
+  }
+}
+.rowTotal .td {
+  border-bottom: none;
+}
+.rowTotal .td:nth-child(1) {
+  font-size: 17px;
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+  @media (max-width: 767px) {
+    font-size: 15px;
+  }
+}

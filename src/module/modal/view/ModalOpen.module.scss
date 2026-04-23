@@ -1,0 +1,82 @@
+.overlay {
+  inset: 0;
+  display: flex;
+  z-index: 9999;
+  position: fixed;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+.modal {
+  width: 1200px;
+  max-height: 935px;
+  height: 100%;
+  padding: 27px 15px;
+  border-radius: 16px;
+  background: #ffffff;
+  overflow-y: auto;
+}
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.title {
+  font-size: 28px;
+  margin-left: 29px;
+  @media (max-width: 1024px) {
+    font-size: 24px;
+  }
+  @media (max-width: 767px) {
+    font-size: 20px;
+    margin-left: 10px;
+  }
+}
+.btn {
+  width: 24px;
+  margin-right: 29.5px;
+  @media (max-width: 1024px) {
+    width: 24px;
+  }
+  @media (max-width: 767px) {
+    width: 15px;
+    margin-right: 5%;
+  }
+}
+.note {
+  font-size: 16px;
+  color: #8c8c8c;
+  margin-top: 20px;
+  margin-left: 29px;
+  .red {
+    color: #f3332d;
+  }
+  @media (max-width: 1024px) {
+    margin-top: 12px;
+  }
+  @media (max-width: 767px) {
+    width: 80%;
+    margin-top: 12px;
+    margin-left: 9px;
+    letter-spacing: -1.1%;
+  }
+}
+.filterWrapper {
+  height: 58px;
+  display: flex;
+  margin-top: 28px;
+  margin-left: 25px;
+  max-width: 1150px;
+  align-items: center;
+  border-radius: 30px;
+  border: 1px solid #e0e0e0;
+  @media (max-width: 1024px) {
+    height: 49px;
+  }
+  @media (max-width: 767px) {
+    height: 46px;
+    margin-top: 20px;
+    margin-left: 5px;
+  }
+}

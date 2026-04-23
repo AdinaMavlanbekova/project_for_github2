@@ -1,0 +1,77 @@
+.card {
+  width: 295px;
+  height: 420px;
+  background: linear-gradient(180deg, rgba(0, 31, 103, 0.85) 0%, rgba(23, 89, 246, 0.85) 100%);
+  border-radius: 16px;
+  padding: 16px 24px 22px 24px;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 1024px) {
+    min-width: 163px;
+    width: 100%;
+    height: 248px;
+    border-radius: 8px;
+    padding: 12px;
+  }
+  @media (max-width: 767px) {
+    min-width: 0;         
+    max-width: none;       
+    width: auto;  
+    height: 248px;
+    flex: 0 0 calc(50% - 8px);
+  }
+
+  .description {
+    width: 200px;
+    height: 201px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow: hidden;
+  
+    h5 {
+      line-height: 120%;
+      letter-spacing: -2.1%;
+    }
+
+    @media (max-width: 1024px) {
+      width: 100%;
+      gap: 6px;
+      h5 {
+        letter-spacing: -1px;
+      }
+    }
+  }
+
+  .icon {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    margin-top: auto;
+
+    img {
+      height: 188px;
+    }
+
+    @media (max-width: 1024px) {
+      img {
+        width: 95px;
+        height: 95px;
+      }
+    }
+  }
+}
+
+.lightGradient {
+  @extend .card;
+  background: linear-gradient(180deg, rgba(4, 44, 165, 0.8) 0%, rgba(194, 203, 239, 0.8) 100%);
+}
+
+html[data-accessible='true'] .card {
+  height: auto;
+  width: auto;
+  .description {
+    width: 500px;
+  }
+}

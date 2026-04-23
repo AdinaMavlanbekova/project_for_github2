@@ -1,0 +1,29 @@
+.bgc {
+  background: linear-gradient(90deg, #1759F6 0%, #0D3490 100%);
+  height: 256px;
+  text-align: center;
+  padding: 38px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+
+  .titleWidth {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+html[data-accessible='true'] .bgc {
+  height: auto;
+}

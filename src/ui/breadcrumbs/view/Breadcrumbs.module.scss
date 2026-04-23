@@ -1,0 +1,48 @@
+.breadcrumbs {
+  position: absolute;
+  padding-top: 10px;
+
+  @media (max-width: 767px) {
+    display: none;
+  }
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: none;
+    color: var(--white);
+  }
+}
+
+.current {
+  cursor: default;
+}
+
+.separator {
+  margin: 0 4px;
+  color: #b3b3b3;
+  user-select: none;
+  svg {
+    width: 5px;
+    height: 10px;
+    stroke: var(--grey1);
+  }
+}

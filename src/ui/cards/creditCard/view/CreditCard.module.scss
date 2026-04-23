@@ -1,0 +1,64 @@
+.cardWrapper {
+  max-width: 610px;
+  width: 100%;
+  height: 501px;
+  background: linear-gradient(180deg, rgba(4, 44, 165, 0.8) 0%, rgba(194, 203, 239, 0.8) 100%);
+  border-radius: 16px;
+  padding: 38px 48px 44px 48px;
+  flex: 0 0 calc((100% - 20px) / 2);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  @media (max-width: 1024px) {
+    height: 266px !important;
+    border-radius: 8px;
+    padding: 24px 18px;
+  }
+
+  a {
+    margin-top: auto; 
+    display: block;
+    
+    @media (max-width: 1024px) {
+      width: 100% !important;
+
+      > button {
+        width: 100%;
+      }
+    }
+  }
+  
+
+  h2 {
+    line-height: 120%;
+    max-height: 92px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    @media (max-width: 1024px) {
+      max-height: 60px;
+    }
+  }
+  h5 {
+    // height: 210px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+
+    @media (max-width: 1024px) {
+      height: 75px;
+    }
+
+    @media (max-width: 767px) {
+      height: 82px;
+    }
+  }
+}
+
+html[data-accessible='true'] .cardWrapper {
+  height: auto;
+}

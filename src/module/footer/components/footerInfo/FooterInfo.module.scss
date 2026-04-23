@@ -1,0 +1,53 @@
+.blockInfo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  p {
+    max-width: 280px;
+    width: 100%;
+  }
+
+  @media(max-width: 1024px) {
+    flex-wrap: wrap;
+    row-gap: 25px;
+  }
+}
+.hr {
+  border: 1px solid var(--line-grey);
+  margin: 28px 0;
+}
+.icon {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+  svg {
+    width: 50px;
+    height: 50px;
+  }
+
+ p {
+   max-width: 393px;
+   width: 100%;
+ }
+}
+.geeksLink {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 48px;
+  background-color: var(--black);
+  color: yellow;
+  gap: 8px;
+}
+.whatsappLink {
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px); 
+    border-radius: 50%;
+  }
+}

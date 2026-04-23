@@ -1,0 +1,27 @@
+.leftWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  .sum {
+    margin-top: 8px;
+  }
+
+  .error {
+    border: 2px solid var(--red) !important;
+    border-radius: 6px;
+  }
+
+  .field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .errorText {
+    position: absolute;
+    bottom: -22px;
+    left: 0;
+  }
+}
+

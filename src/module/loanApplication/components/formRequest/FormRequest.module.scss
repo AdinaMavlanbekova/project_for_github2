@@ -1,0 +1,82 @@
+%checkboxBase {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 3px solid #DDDDDD;
+  border-radius: 5px;
+  background: var(--white);
+  position: relative;
+  flex-shrink: 0;
+
+  &:checked {
+    background: var(--white);
+    border-color: var(--main-blue);
+  }
+  &:checked::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    top: 0px;
+    width: 8px;
+    height: 16px;
+    border: solid var(--main-blue);
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+  }
+}
+
+.agreeWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 50px;
+
+  input[type="checkbox"] {
+    @extend %checkboxBase;
+  }
+
+  @media (max-width: 1024px) {
+    margin-bottom: 48px;
+  }
+  @media (max-width: 767px) {
+    margin-bottom: 30px;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+
+  @media (max-width: 1024px) {
+    gap: 28px;
+  }
+  @media (max-width: 767px) {
+    gap: 25px;
+  }
+
+  button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 1024px) {
+      width: 400px;
+    }
+    @media (max-width: 767px) {
+      width: 100%;
+    }
+  }
+}
+.error {
+  border: 2px solid var(--red) !important;
+  border-radius: 6px;
+}
+.checkboxError input[type="checkbox"] {
+  border: 2px solid var(--red) !important;
+}
+

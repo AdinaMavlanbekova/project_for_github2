@@ -1,0 +1,118 @@
+@use './resetStyles.scss';
+
+@font-face {
+  font-family: 'Inter';
+  src: url(/src/assets/fonts/Inter-Variable.woff2) format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --a11y-letter-spacing: 0;
+  --a11y-line-height: 1.4;
+  --a11y-font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+/* Межбуквенное расстояние */
+:root[data-letter-spacing='standard'] { --a11y-letter-spacing: 0; }
+:root[data-letter-spacing='medium'] { --a11y-letter-spacing: 0.06em; }
+:root[data-letter-spacing='large'] { --a11y-letter-spacing: 0.12em; }
+
+/* Межстрочный интервал */
+:root[data-line-height='standard'] { --a11y-line-height: 1.4; }
+:root[data-line-height='medium'] { --a11y-line-height: 1.7; }
+:root[data-line-height='large'] { --a11y-line-height: 2.0; }
+
+/* Шрифт */
+:root[data-font-family='sans'] { --a11y-font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+:root[data-font-family='serif'] { --a11y-font-family: Georgia, "Times New Roman", Times, serif; }
+
+/* Базовое применение */
+body {
+  background-color: var(--main-bgc);
+
+  letter-spacing: var(--a11y-letter-spacing);
+  line-height: var(--a11y-line-height);
+  font-family: var(--a11y-font-family);
+}
+/* Встроенные элементы выключены */
+:root[data-embedded-off] iframe,
+:root[data-embedded-off] video,
+:root[data-embedded-off] embed,
+:root[data-embedded-off] object {
+  display: none !important;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6, p, span {
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+button {
+  cursor: pointer;
+  transition: transform .15s ease, background .3s ease;
+  position: relative;
+
+  &:hover { transform: translateY(-2px); }
+}
+html[data-accessible='true'] button {
+  height: auto;
+  padding: 12px;
+}
+
+html[data-accessible='true'] body,
+html[data-accessible='true'] p,
+html[data-accessible='true'] span,
+html[data-accessible='true'] a,
+html[data-accessible='true'] li,
+html[data-accessible='true'] label,
+html[data-accessible='true'] input,
+html[data-accessible='true'] textarea,
+html[data-accessible='true'] button,
+html[data-accessible='true'] h1,
+html[data-accessible='true'] h2,
+html[data-accessible='true'] h3,
+html[data-accessible='true'] h4,
+html[data-accessible='true'] h5,
+html[data-accessible='true'] h6 {
+  line-height: var(--a11y-line-height) !important;
+  letter-spacing: var(--a11y-letter-spacing) !important;
+  font-family: var(--a11y-font-family) !important;
+}
+
+
+.panelOpen {
+  --panel-heigh: 105px;
+  padding-top: var(--panel-heigh);
+}
+
+svg {
+  vertical-align: -0.125em;
+}
+
+.title {
+  @media (max-width: 1024px) {
+    margin-bottom: 28px;
+  }
+  @media (max-width: 767px) {
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+}

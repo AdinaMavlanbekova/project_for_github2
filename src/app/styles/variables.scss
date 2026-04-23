@@ -1,0 +1,114 @@
+:root {
+  --white: #ffffff;
+  --white70: #FFFFFFB2;
+  --white2: #F9F9F9;
+  --black: #000000;
+  --main-bgc: #F1F7FD;
+  --main-blue: #1F53DC;
+  --blue: #345BAB;
+  --light-blue1: #DFEEFA;
+  --light-blue2: #C7E0F6;
+  --green1: #0ABB64;
+  --green2: #48B73E;
+  --red: #D21A1A;
+  --red2: #F3332D;
+  --grey1: #B0B0B0;
+  --grey2: #6D6D6D;
+  --grey-title: #6E6E6E;
+  --grey-title2: #A4A4A4;
+  --line-grey: #838383;
+  --brown: #3D3D3D;
+  --crumb-grey: #5D5D5D;
+}
+
+//черный на белом
+html[data-accessible='true'][data-color-scheme='blackOnWhite'] {
+  --main-bgc: #ffffff;
+  --white: #ffffff;
+  --white2: #ffffff;
+
+  --black: #000000;
+
+  --main-blue: #000000;
+  --blue: #000000;
+
+  --light-blue1: #f2f2f2;
+  --light-blue2: #e5e5e5;
+
+  --grey1: #4d4d4d;
+  --grey2: #333333;
+  --grey-title: #1a1a1a;
+  --grey-title2: #2e2e2e;
+
+  --line-grey: #000000;
+
+  --green1: #0A8F4A;
+  --green2: #0A8F4A;
+
+  --red: #B00020;
+  --red2: #B00020;
+
+  --brown: #000000;
+}
+
+ //белый на черном
+ html[data-accessible='true'][data-color-scheme='whiteOnBlack'] {
+  --main-bgc: #000000;
+
+  --black: #ffffff;
+  --white: #000000;
+  --white2: #000000;
+
+  --main-blue: #ffffff;
+  --blue: #e0e0ff;
+
+  --light-blue1: #1F53DC;
+  --light-blue2: #DFEEFA;
+
+  --grey1: #e0e0e0;
+  --grey2: #f5f5f5;
+  --grey-title: #dcdcdc;
+  --grey-title2: #cccccc;
+
+  --line-grey: #ffffff;
+
+  --green1: #5BE37C;
+  --green2: #5BE37C;
+
+  --red: #FF6B6B;
+  --red2: #FF6B6B;
+
+  --brown: #ffffff;
+}
+
+
+//черный на синем
+html[data-accessible='true'][data-color-scheme='blackOnBlue'] {
+  --main-bgc: #1F53DC;
+
+  --black: #000000;
+  --white: #ffffff;
+  --white2: #f0f0f0;
+
+  --main-blue: #000000;
+  --blue: #000000;
+
+  --light-blue1: #DFEEFA;
+  --light-blue2: #C7E0F6;
+
+  --grey1: #f0f0f0;
+  --grey2: #ffffff;
+  --grey-title: #000000;
+  --grey-title2: #eaeaea;
+
+  --line-grey: #ffffff;
+
+  --green1: #5BE37C;
+  --green2: #5BE37C;
+
+  --red: #FF6B6B;
+  --red2: #FF6B6B;
+
+  --brown: #000000;
+}
+

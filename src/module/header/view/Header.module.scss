@@ -1,0 +1,274 @@
+.headerColor {
+  background-color: var(--white);
+}
+
+.headerWrapper {
+  height: 88px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  img {
+    width: 85px;
+    height: 63px;
+
+    @media (max-width: 767px) {
+      width: 57px;
+    }
+  }
+}
+
+.desktopLogo {
+  display: block;
+}
+
+.mobileLogo {
+  display: none;
+}
+
+.langDesktop {
+  display: block;
+
+  @media (max-width: 767px) {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .desktopLogo {
+    display: none;
+  }
+
+  .mobileLogo {
+    display: block;
+  }
+}
+
+.linksWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 53px;
+
+  p {
+    &:hover {
+      transform: translateY(-2px);
+      transition: transform 0.15s ease, background 0.3s ease;
+      color: var(--main-blue);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    display: none;
+  }
+}
+
+.icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+
+  @media (max-width: 767px) {
+    gap: 10px;
+  }
+}
+
+.icon {
+  background-color: var(--main-bgc);
+  width: 36px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+
+  &:hover {
+    transform: translateY(-2px);
+    transition: transform 0.15s ease, background 0.3s ease;
+  }
+
+  @media (max-width: 767px) {
+    width: 34px;
+  }
+}
+
+.openPanel {
+  position: absolute;
+  right: 20px;
+  top: 75px;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 999;
+  width: 260px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.burger {
+  display: none;
+
+  width: 18px;
+  height: 12px;
+  padding: 0;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (max-width: 1024px) {
+    display: inline-flex;
+  }
+
+  span {
+    display: block;
+    height: 1.5px;
+    width: 100%;
+    background-color: var(--main-blue);
+    border-radius: 2px;
+
+    transition:
+      transform 0.25s ease,
+      opacity 0.2s ease,
+      background-color 0.25s ease;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1a4bc3;
+    outline-offset: 4px;
+  }
+}
+
+.burgerOpen {
+  span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+
+  span:nth-child(2) {
+    opacity: 0;
+  }
+
+  span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+}
+
+.mobileMenu {
+  display: none;
+
+  @media (max-width: 1024px) {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 0;
+  }
+}
+
+.burgerOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  overflow-x: clip;
+  overflow-x: hidden;
+}
+
+.burgerPanel {
+  box-sizing: border-box;
+  width: 100%;
+  background: linear-gradient(90deg, #1759F6 0%, #0D3490 100%);
+
+  padding: 32px 30px 46px 50px;
+
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  max-height: 100dvh;
+  max-height: 100vh;
+  overflow-y: auto;
+
+  @media (max-width: 767px) {
+    padding: 24px 16px 0 24px;
+    height: 100dvh;
+    height: 100vh;
+  }
+}
+
+.burgerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.burgerIcons {
+  display: flex;
+  gap: 15px;
+}
+
+.burgerClose {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-size: 24px;
+}
+
+.burgerNav {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.open {
+  opacity: 1;
+  pointer-events: auto;
+
+  .burgerPanel {
+    transform: translateX(0);
+  }
+}
+
+html[data-accessible='true'] .headerWrapper {
+  height: auto;
+  padding: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .burgerOverlay,
+  .burgerPanel,
+  .burger span {
+    transition: none;
+  }
+}

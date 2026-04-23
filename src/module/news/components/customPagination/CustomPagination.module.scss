@@ -1,0 +1,31 @@
+.pagination {
+  gap: 8px;
+  display: flex;
+  margin: 40px 0;
+  align-items: center;
+  justify-content: center;
+}
+.page,
+.arrow {
+  width: 50px;
+  height: 50px;
+  font-size: 16px;
+  color: #5d5d5d;
+  font-weight: 700;
+  background: #fff;
+  border-radius: 6px;
+  border: 2px solid #c7c4c4;
+}
+.page:hover {
+  background: #d4d4d4cc;
+}
+.active {
+  color: #fff;
+  background: #0abb64;
+}
+.arrow:disabled {
+  cursor: not-allowed;
+}
+.arrow:hover {
+  background: #d4d4d4cc;
+}

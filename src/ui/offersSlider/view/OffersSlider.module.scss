@@ -1,0 +1,264 @@
+.sliderImg {
+  max-width: 1240px;
+  width: 100%;
+  height: 482px;
+  overflow: hidden;
+  border-radius: 16px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+  }
+
+  @media (max-width: 1024px) {
+    height: 268px;
+    border-radius: 0px;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 0px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    height: 188px;
+    border-radius: 4px;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 4px;
+    }
+  }
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+  margin-bottom: 38px;
+
+  @media (max-width: 1024px) {
+    margin-bottom: 28px;
+  }
+
+  @media (max-width: 767px) {
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+}
+
+.swiperWrapper {
+  position: relative;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+
+  .navPrev,
+  .navNext {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(31, 83, 220, 0.3);
+
+    svg {
+      width: 10px;
+      height: 20px;
+    }
+
+    path {
+      stroke: var(--black);
+      stroke-width: 2;
+      fill: none;
+      transition: stroke 0.3s ease;
+    }
+
+    &:hover {
+      background: var(--main-blue);
+
+      path {
+        stroke: var(--black);
+      }
+  }
+}
+
+.navPrev {
+  left: 146px;
+}
+
+.navNext {
+  right: 146px;
+}
+
+@media (max-width: 1024px) {
+  .navPrev,
+  .navNext {
+    width: 24px;
+    height: 24px;
+
+    svg {
+      width: 8px;
+      height: 16px;
+    }
+  }
+
+  .navPrev {
+    left: 92px;
+  }
+
+  .navNext {
+    right: 92px;
+  }
+}
+
+@media (max-width: 767px) {
+  .navPrev {
+    left: 62px;
+  }
+
+  .navNext {
+    right: 62px;
+  }
+}
+  :global([class*='custom-pagination']) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    opacity: 1 !important;
+  }
+
+  :global([class*='custom-pagination'] .swiper-pagination-bullet) {
+    width: 10px;
+    height: 10px;
+    background: #d9d9d9;
+    opacity: 1 !important;
+    transition:
+      opacity 0.3s ease,
+      background 0.3s ease;
+    border-radius: 50%;
+  }
+
+  :global([class*='custom-pagination'] .swiper-pagination-bullet-active) {
+    opacity: 1 !important;
+    background: #1f53dc;
+    width: 15px;
+    height: 15px;
+    background-color: #1f53dc;
+  }
+
+  :global(.swiper-slide-prev),
+  :global(.swiper-slide-next) {
+    transform: scale(0.95);
+    filter: blur(3.5px);
+    opacity: 0.8;
+  }
+
+  :global(.swiper-slide-active) {
+    transform: scale(1);
+    filter: blur(0);
+    opacity: 1;
+    z-index: 2;
+  }
+
+  @media (max-width: 1024px) {
+    max-width: 1024px;
+    :global {
+      .swiper-button-next,
+      .swiper-button-prev {
+        width: 24px;
+        height: 24px;
+
+        svg {
+          width: 8px;
+          height: 16px;
+        }
+      }
+    }
+    :global([class*='custom-pagination']) {
+      margin-top: 14px;
+      gap: 6px;
+    }
+     :global([class*='custom-pagination'] .swiper-pagination-bullet) {
+      width: 8px;
+      height: 8px;
+    }
+
+    :global([class*='custom-pagination'] .swiper-pagination-bullet-active) {
+      width: 12px;
+      height: 12px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    max-width: 767px;
+    :global {
+      .swiper-button-next,
+      .swiper-button-prev {
+        width: 24px;
+        height: 24px;
+
+        svg {
+          width: 8px;
+          height: 16px;
+        }
+      }
+      .swiper-button-prev {
+        left: 62px;
+      }
+
+      .swiper-button-next {
+        right: 62px;
+      }
+    }
+      :global([class*='custom-pagination']) {
+      margin-top: 12px;
+      gap: 6px;
+    }
+
+    :global([class*='custom-pagination'] .swiper-pagination-bullet) {
+      width: 8px;
+      height: 8px;
+    }
+
+    :global([class*='custom-pagination'] .swiper-pagination-bullet-active) {
+      width: 10px;
+      height: 10px;
+    }
+  }
+}
+
+.fixedButtons {
+  position: absolute;
+  bottom: 100px;
+  left: 10%;
+  display: flex;
+  gap: 18px;
+  z-index: 5;
+
+  @media (max-width: 1024px) {
+    bottom: 50px;
+  }
+  @media (max-width: 767px) {
+    bottom: 20px;
+  }
+}
+
